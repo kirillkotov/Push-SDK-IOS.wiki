@@ -1,0 +1,6 @@
+Создаём новый App ID приложения:
+•	В консоли разработчика на странице «Certificates, Identifiers & Profiles» (https://developer.apple.com/account/ios/certificate/)  нажать   во вкладке «Identifiers» (рис. 36).
+•	Выбрать App IDs и нажать кнопку «Continue» (рис. 37).
+•	Ввести данные о платформе, описание и Bundle ID и нажать кнопку «Continue» (рис. 38).
+•	Выдать разрешение на отправку push-сообщений и нажать кнопку «Continue» (рис. 39).
+•	Нажать кнопку «Register» (рис. 40).
