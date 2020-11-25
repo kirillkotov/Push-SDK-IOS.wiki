@@ -29,16 +29,16 @@
 Определены специальные типы данных для ответов процедур. Эти типы доступны из SDK:
 Тип данных общего ответа для всех процедур:
 
-`struct HyberFunAnswerGeneral(`
+ `struct HyberFunAnswerGeneral(`
     `var code: Int,`
     `var result: String,`
     `var description: String,`
     `var body: String`
-`)`
+ `)`
 
 Тип данных для ответа процедуры регистрации:
 
-`struct HyberFunAnswerRegister(`
+ `struct HyberFunAnswerRegister(`
     `var code: Int,`
     `var result: String,`
     `var description: String,`
@@ -47,19 +47,18 @@
     `var userId: String,`
     `var userPhone: String,`
     `var createdAt: String`
-`)`
+ `)`
 
 
 Приём сообщений
 Поддерживается приём сообщений в нужную часть кода приложения с помощью NotificationCenter.
 Пример регистрации и использования:
 
-`    override func viewDidLoad() {`
+     `override func viewDidLoad() {`
         `super.viewDidLoad()`
         `//register in notification center`
         `NotificationCenter.default.addObserver(self, selector: #selector(onReceiveFromPushServer(_:)), name: .receivePushKData, object: nil)`
         `UNUserNotificationCenter.current().delegate = self`
-    
     `}`
     
     `//processing incoming data message`
