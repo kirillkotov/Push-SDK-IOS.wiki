@@ -18,6 +18,8 @@
 
 Регистрируем новый ключ:
 * В консоли разработчика на странице «Certificates, Identifiers & Profiles» (https://developer.apple.com/account/ios/certificate/)  нажать   во вкладке «Key».
+![](https://user-images.githubusercontent.com/73233921/100166394-b7196400-2ecd-11eb-8634-b5b564575d52.png)
+
 * Ввести название нового ключа и выбрать «Apple Push Notifications servise (APNs)» и нажать кнопку «Continue» (рис. 41).
 * Нажать кнопку «Register» (рис. 42).
 * Загружаем себе файл с ключом через кнопку «Download», копируем key id и id аккаунта разработчика (рис. 43).
