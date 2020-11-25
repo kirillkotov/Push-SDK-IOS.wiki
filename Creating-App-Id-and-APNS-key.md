@@ -8,3 +8,5 @@
 ![Рис. 32. Страница «Certificates, Identifiers & Profiles» вкладка «Identifiers».](https://user-images.githubusercontent.com/73233921/100165745-15454780-2ecc-11eb-8674-2230a07089d7.png)
 
 ![Рис. 34. Ввод данных для регистрации нового App ID](https://user-images.githubusercontent.com/73233921/100166027-c946d280-2ecc-11eb-8bc8-2510df224dd3.png)
+
+![Рис. 35. Включение разрешения на отправку push-сообщений.](https://user-images.githubusercontent.com/73233921/100166165-1aef5d00-2ecd-11eb-9ad9-2a359f713c5e.png)
