@@ -4,3 +4,5 @@
 •	Ввести данные о платформе, описание и Bundle ID и нажать кнопку «Continue» (рис. 38).
 •	Выдать разрешение на отправку push-сообщений и нажать кнопку «Continue» (рис. 39).
 •	Нажать кнопку «Register» (рис. 40).
+
+![Рис. 32. Страница «Certificates, Identifiers & Profiles» вкладка «Identifiers».](https://user-images.githubusercontent.com/73233921/100165745-15454780-2ecc-11eb-8674-2230a07089d7.png)
