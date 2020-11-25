@@ -23,3 +23,12 @@
 * Ввести название нового ключа и выбрать «Apple Push Notifications servise (APNs)» и нажать кнопку «Continue» (рис. 41).
 * Нажать кнопку «Register» (рис. 42).
 * Загружаем себе файл с ключом через кнопку «Download», копируем key id и id аккаунта разработчика (рис. 43).
+![](https://user-images.githubusercontent.com/73233921/100166502-ed56e380-2ecd-11eb-9587-57b67bfae8c8.png)
+
+В консоли Firebase, расположенной по адресу https://console.firebase.google.com, перейти в настройки проекта.
+Во вкладке «Cloud Messaging» в разделе «iOS app configuration», «APNs Authentication Key» нажать кнопку «Upload».
+![](https://user-images.githubusercontent.com/73233921/100166673-4d4d8a00-2ece-11eb-9bab-e887863e79ae.png)
+
+![](https://user-images.githubusercontent.com/73233921/100166727-6ce4b280-2ece-11eb-824b-48805aa75da8.png)
+
+![](https://user-images.githubusercontent.com/73233921/100166747-7cfc9200-2ece-11eb-9f26-b85dfa2e668e.png)
