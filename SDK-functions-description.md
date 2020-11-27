@@ -1,14 +1,14 @@
 All this functions are available from PushSDK class
 For using it, create this class new instance first
 
-_
+***
 * New device registration. Register your device on push server
 ```swift
 pushRegisterNew(user_phone: String, user_password: String, x_push_sesion_id: String, x_push_ios_bundle_id: String, X_Push_Client_API_Key: String)->PushKFunAnswerRegister
 
 pushRegisterNew(user_phone: String, user_password: String, x_push_ios_bundle_id: String, X_Push_Client_API_Key: String)->PushKFunAnswerRegister
 ```
-_
+***
 
 * Clear local device on server. This function clear on push server only locally saved device id
 ```swift
