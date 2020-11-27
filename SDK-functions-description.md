@@ -14,39 +14,40 @@ pushRegisterNew(user_phone: String, user_password: String, x_push_ios_bundle_id:
 ```swift
 pushClearCurrentDevice()->PushKGeneralAnswerStruct
 ```
-
+***
 
 * get message history
 ```swift
 public func pushGetMessageHistory(period_in_seconds: Int) -> PushKFunAnswerGetMessageHistory
 ```
-
+***
 
 * Get all devices from server
 ```swift
 pushGetDeviceAllFromServer() -> PushKFunAnswerGetDeviceList
 ```
-
+***
 
 * update firebase token on push server. Update your token on firebase platform first
 ```swift
 pushUpdateRegistration() -> PushKGeneralAnswerStruct
 ```
-
+***
 
 * message callback
 ```swift
 pushSendMessageCallback(message_id: String, message_text: String) -> PushKGeneralAnswerStruct
 ```
-
+***
 
 * Send delivery report to server
 ```swift
 pushMessageDeliveryReport(message_id: String) -> PushKGeneralAnswerStruct
 ```
-
+***
 
 * Clear all devices registered with current msisdn
 ```swift
 pushClearAllDevice()->PushKGeneralAnswerStruct
 ```
+***
