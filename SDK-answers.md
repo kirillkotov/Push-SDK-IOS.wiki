@@ -1,13 +1,13 @@
-200	Ok
+200	Ok <br>
 
-answers from remote server
-401 HTTP code	(Client error) authentication error, probably errors
-400 HTTP code	(Client error) request validation error, probably errors
-500 HTTP code	(Server error)
-
-sdk errors
-700	internal SDK error
-701	already exists
-704	not registered
-705	network error
-710	unknown error
+answers from remote server <br>
+401 HTTP code	(Client error) authentication error, probably errors <br>
+400 HTTP code	(Client error) request validation error, probably errors <br>
+500 HTTP code	(Server error) <br>
+ <br>
+sdk errors <br>
+700	internal SDK error <br>
+701	already exists <br>
+704	not registered <br>
+705	network error <br>
+710	unknown error <br>
